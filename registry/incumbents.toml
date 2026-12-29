@@ -2568,3 +2568,11 @@ id = "duplicati"
 name = "Duplicati"
 commands = ["duplicati", "duplicati-cli"]
 apps = ["Duplicati"]
+
+[[incumbent]]
+id = "winstep-nexus"
+name = "Winstep Nexus"
+maker = "Winstep"
+aliases = ["Nexus Dock", "Nexus"]
+apps = ["Nexus", "Winstep Nexus"]
+os = ["windows"]

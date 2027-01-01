@@ -2683,3 +2683,19 @@ maker = "Microsoft"
 aliases = ["Microsoft PC Manager"]
 apps = ["PC Manager", "Microsoft PC Manager"]
 os = ["windows"]
+
+[[incumbent]]
+id = "plasma-systemmonitor"
+name = "Plasma System Monitor"
+maker = "KDE"
+aliases = ["KDE System Monitor", "KSysGuard", "KDE task manager"]
+commands = ["plasma-systemmonitor", "ksysguard"]
+os = ["linux"]
+
+[[incumbent]]
+id = "gnome-system-monitor"
+name = "GNOME System Monitor"
+maker = "GNOME"
+aliases = ["GNOME task manager"]
+commands = ["gnome-system-monitor"]
+os = ["linux"]

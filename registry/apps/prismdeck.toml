@@ -8,7 +8,7 @@ keywords = ["game dock", "app dock", "game launcher", "dynamic island", "notch",
 good_to_know = ["reads-other-apps"]
 alternatives_to = [
   { name = "winstep-nexus", relation = "partial",
-    notes = "Native Rust liquid-glass dock for games, apps, folders, and links with near-zero hidden idle usage and a built-in Dynamic Notch (music & synced lyrics, notifications history, Discord voice controls, focus timer, to-do list, files shelf, and captures). Adds animated color themes, calm light themes, smart edge auto-hide, Dock Profiles, Glass Stacks, live hover previews, Nexus import, controller support, and Arabic/RTL UI. Missing: taskbar/tray replacement, multiple simultaneous docks, weather/email widgets, GPU temp sensors, and bitmap .nxtheme skins. Beta and unsigned. Keep Winstep Nexus if you want a taskbar replacement or multiple simultaneous docks.",
+    notes = "Native Rust liquid-glass dock for games, apps, folders, and links with near-zero hidden idle usage and a built-in Dynamic Notch (music & synced lyrics, notifications history, Discord voice controls, focus timer, to-do list, files shelf, and captures). Adds animated color themes, calm light themes, smart edge auto-hide, Dock Profiles, Glass Stacks, live hover previews, Nexus import, controller support, and Arabic/RTL UI. Missing: taskbar/tray replacement, multiple simultaneous docks, weather/email widgets, GPU temp sensors, and bitmap .nxtheme skins. Beta and unsigned (0/69 VirusTotal clean on attested 1.5-beta MSVC build). Keep Winstep Nexus if you want a taskbar replacement or multiple simultaneous docks.",
     compared_on = "windows",
     checked = "2027-01-01" },
   { name = "playnite", relation = "partial",

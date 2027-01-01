@@ -4,7 +4,7 @@ category = "games"
 gui = true
 icon = "https://raw.githubusercontent.com/iv0rtexx/PrismDeck/HEAD/assets/prismdeck-logo.png"
 binaries = ["PrismDeck"]
-keywords = ["game dock", "app dock", "game launcher", "dynamic island", "notch", "liquid glass", "acrylic", "lyrics", "discord", "notifications", "steam", "epic", "playnite", "controller", "rtl", "arabic"]
+keywords = ["game dock", "app dock", "game launcher", "dynamic island", "notch", "liquid glass", "acrylic", "lyrics", "discord", "notifications", "steam", "epic"]
 good_to_know = ["reads-other-apps"]
 alternatives_to = [
   { name = "winstep-nexus", relation = "partial",

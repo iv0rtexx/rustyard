@@ -1,8 +1,8 @@
 name = "Orrera"
-repository = "https://github.com/iv0rtexx/PrismDeck"
+repository = "https://github.com/iv0rtexx/Orrera"
 category = "desktop"
 gui = true
-icon = "https://raw.githubusercontent.com/iv0rtexx/PrismDeck/HEAD/assets/orrera-logo.png"
+icon = "https://raw.githubusercontent.com/iv0rtexx/Orrera/HEAD/assets/orrera-logo.png"
 binaries = ["Orrera"]
 keywords = ["desktop sanctuary", "liquid glass", "dynamic island", "halo", "desktop widgets", "game dock", "app dock", "mood board", "desktop pet", "direct2d", "arabic", "rtl"]
 good_to_know = ["reads-other-apps"]
